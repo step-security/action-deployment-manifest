@@ -67,3 +67,4 @@ jobs:
           VALIDATE_LINT: false
           VALIDATE_SHELL_SHFMT: false
           VALIDATE_BIOME_LINT: false
+          VALIDATE_PRE_COMMIT: false
